@@ -2,7 +2,9 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <title>Formulaire d'enregistrement</title>
+  <h1>Formulaire d'enregistrement</h1>
+  <!-- devient : -->
+  <h1>Formulaire d'enregistrement — v2.0</h1>
   <style>
     body { font-family: Arial; max-width: 600px; margin: 40px auto; }
     input { padding: 8px; margin: 5px; width: 200px; }
